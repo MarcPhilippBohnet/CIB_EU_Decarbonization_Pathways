@@ -1,0 +1,31 @@
+﻿Future realization of descriptor,Transition Risk,Financial Stability,Political Stability,Probability of Occurance,Social Coherence
+A1: EU green financial policies will not exist,-2.75,-5.428571429,-3.571428571,-6.571428571,-2.5
+A2: EU green financial policies will be ambitious,-0.875,3.428571429,-1.857142857,3.714285714,1.875
+B1: ECB will not adopt a climate mandate,1,-2.857142857,-1.428571429,-3.333333333,-0.714285714
+"B2: ECB will adopt a climate mandate (e.g., including green collateral framework and green Quantitative Easing)",0.5,3,1.285714286,3.166666667,2.428571429
+C1: EU Financial market actors will partially take climate transition risks into account,2,1,0.571428571,6.571428571,-0.571428571
+C2: EU Financial market actors will fully take climate transition risks into account,5.25,6.857142857,4.285714286,1.428571429,2.571428571
+D1: Carbon-intensive firms will have lower cost of capital than green firms,-0.25,-3.142857143,-0.285714286,-5.571428571,-3.142857143
+D2: Carbon-intensive firms will have higher cost of capital than green firms,-1.125,2.428571429,-0.285714286,6.833333333,2.714285714
+E1: EU CO2 price will be low,0.25,-3.285714286,0.714285714,-5,0.571428571
+E2: EU CO2 prices will be high (above 150€),-0.125,1.428571429,-2.428571429,4.5,-3.142857143
+F1: Investments in climate adaptation will be moderate,-2.375,0.857142857,-0.333333333,1.428571429,0.375
+F2: Investments in climate adaptation will be high,2.75,5.857142857,4.166666667,4.857142857,5.125
+G1: Some fragmented climate risk data will be available,0.75,-0.142857143,-0.142857143,5.428571429,-0.375
+G2: Comprehensive climate risk data will be available,4.625,5,1.285714286,3.142857143,1.125
+H1: carbon-intensive sectors will not lobby against the low carbon transition,0.25,4,2.857142857,-6.857142857,4.125
+H2: carbon-intensive sectors will lobby strongly against the low carbon transition,-1.375,-3.142857143,-4,5.142857143,-5.125
+"I1: Climate movements have strong political influence (e.g., fridays for future)",-4.625,0.714285714,0.714285714,1.285714286,-0.142857143
+"I2: Movements against climate policies have strong political influence (e.g., yellow vests)",-1.25,-2.714285714,-4.142857143,4.857142857,-3.857142857
+J1: EU GDP will decrease,-5.142857143,-7,-7.428571429,0.571428571,-6.428571429
+J2: EU GDP will increase,3.571428571,5.285714286,4.857142857,3.857142857,3.285714286
+K1: Global mean temperature is on a path towards 1.5 degrees,1.75,4.25,6,-4.571428571,5.5
+K2: Global mean temperature is on a path towards >3 degrees,-5.875,-6.571428571,-6.428571429,2.285714286,-6.75
+L1: Rest of the world will have more ambition in climate policies than the EU,-1,-0.142857143,1.428571429,-3.285714286,2.5
+L2: Rest of the world will have less ambition in climate policies than the EU,-2.375,-3.285714286,-2,3.142857143,-1.625
+M1: EU income Inequality will be higher than today,-2.25,-0.666666667,-6.714285714,3.428571429,-8.125
+M2: EU income inequality will be lower than today,0.75,1.833333333,5,-2.714285714,5.5
+N1: Green technology prices will remain at today's level,-1.125,-2,-2.428571429,-6.571428571,-1.714285714
+N2: Green technology prices will fall substantially compared to today's prices,-2,4.714285714,4.857142857,7,5.142857143
+O1: EU climate policies will not be stable and will not be predictable over time,-5,-6.375,-4.666666667,0.714285714,-5.125
+O2: EU climate policies will be stable and predictable over time,3.625,5.875,5.333333333,-1.142857143,3.875

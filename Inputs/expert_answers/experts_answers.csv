@@ -1,0 +1,211 @@
+,VariableX,VariableY,source,destination,Score_1,Score_2,Score_3,Score_4,Score_5,Score_6,Score_7,Score_8,Score_9,Score_10,Score_11,Score_12,Score_13,Score_14,Score_15,Score_16,Score_17,Score_18,Score_19,Score_20,Score_21
+0,a2: EU green financial policies will be ambitious,b2: ECB will adopt a climate mandate,a2,b2,,,,,1.0,0.0,2.0,3.0,,,,,,,,,,,,,
+1,a2: EU green financial policies will be ambitious,c2: EU FMA's will fully take climate transition risks into account,a2,c2,2.0,2.0,3.0,2.0,2.0,2.0,3.0,3.0,,,,,,,,,,,,,
+2,a2: EU green financial policies will be ambitious,d2: Carbon-intensive firms will have higher cost of capital than green firms,a2,d2,3.0,3.0,2.0,2.0,3.0,3.0,3.0,3.0,,,,,,,,,,,,,
+3,a2: EU green financial policies will be ambitious,e2: EU CO2 prices will be high (above 150€),a2,e2,,,,,-1.0,0.0,0.0,3.0,,,,,,,,,,,2.0,0.0,0.0
+4,a2: EU green financial policies will be ambitious,f2: Investments in climate adaptation will be high,a2,f2,,,,,-1.0,1.0,1.0,-3.0,,,,,,,,,,,2.0,2.0,2.0
+5,a2: EU green financial policies will be ambitious,g2: Comprehensive climate risk data will be available,a2,g2,1.0,1.0,2.0,0.0,3.0,2.0,3.0,3.0,,,,,,,,,,,,,
+6,a2: EU green financial policies will be ambitious,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,a2,h2,,,,,-1.0,2.0,2.0,3.0,3.0,3.0,2.0,1.0,0.0,,,,,,,,
+7,a2: EU green financial policies will be ambitious,i2: Movements against climate policies have strong political influence,a2,i2,,,,,0.0,1.0,2.0,2.0,1.0,0.0,0.0,0.0,0.0,,,,,,,,
+8,a2: EU green financial policies will be ambitious,j2: EU GDP will increase,a2,j2,,,,,0.0,-2.0,1.0,0.0,,,,,,-1.0,0.0,1.0,0.0,0.0,,,
+9,a2: EU green financial policies will be ambitious,k2: Global mean temperature is on a path towards >3 degree,a2,k2,,,,,-3.0,-1.0,-2.0,-3.0,,,,,,-2.0,-3.0,-1.0,-2.0,-1.0,,,
+10,a2: EU green financial policies will be ambitious,l2: Rest of the world will have less ambition in climate policies than the EU,a2,l2,,,,,-2.0,2.0,-2.0,-2.0,,,,,,,,,,,-1.0,0.0,0.0
+11,a2: EU green financial policies will be ambitious,m2: EU income inequality will be lower than today,a2,m2,,,,,0.0,-2.0,0.0,0.0,0.0,-1.0,1.0,0.0,0.0,,,,,,,,
+12,a2: EU green financial policies will be ambitious,n2: Green technology prices will fall substantially compared to today's prices,a2,n2,,,,,-2.0,1.0,-1.0,2.0,,,,,,2.0,2.0,3.0,2.0,1.0,,,
+13,a2: EU green financial policies will be ambitious,o2: EU climate policies will be stable and predictable over time,a2,o2,,,,,3.0,2.0,3.0,2.0,,,,,,,,,,,,,
+14,b2: ECB will adopt a climate mandate,a2: EU green financial policies will be ambitious,b2,a2,,,,,0.0,1.0,1.0,0.0,,,,,,,,,,,,,
+15,b2: ECB will adopt a climate mandate,c2: EU FMA's will fully take climate transition risks into account,b2,c2,3.0,2.0,1.0,1.0,2.0,1.0,2.0,3.0,,,,,,,,,,,,,
+16,b2: ECB will adopt a climate mandate,d2: Carbon-intensive firms will have higher cost of capital than green firms,b2,d2,0.0,1.0,0.0,1.0,3.0,2.0,2.0,3.0,,,,,,,,,,,,,
+17,b2: ECB will adopt a climate mandate,e2: EU CO2 prices will be high (above 150€),b2,e2,,,,,0.0,0.0,0.0,-2.0,,,,,,,,,,,1.0,0.0,0.0
+18,b2: ECB will adopt a climate mandate,f2: Investments in climate adaptation will be high,b2,f2,,,,,1.0,1.0,1.0,3.0,,,,,,,,,,,2.0,0.0,2.0
+19,b2: ECB will adopt a climate mandate,g2: Comprehensive climate risk data will be available,b2,g2,2.0,1.0,3.0,0.0,2.0,2.0,1.0,3.0,,,,,,,,,,,,,
+20,b2: ECB will adopt a climate mandate,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,b2,h2,,,,,0.0,2.0,2.0,2.0,2.0,2.0,3.0,0.0,0.0,,,,,,,,
+21,b2: ECB will adopt a climate mandate,i2: Movements against climate policies have strong political influence,b2,i2,,,,,0.0,0.0,1.0,-1.0,1.0,0.0,0.0,0.0,0.0,,,,,,,,
+22,b2: ECB will adopt a climate mandate,j2: EU GDP will increase,b2,j2,,,,,0.0,1.0,1.0,1.0,,,,,,1.0,0.0,-3.0,0.0,1.0,,,
+23,b2: ECB will adopt a climate mandate,k2: Global mean temperature is on a path towards >3 degree,b2,k2,,,,,-2.0,-1.0,-1.0,-2.0,,,,,,-1.0,-3.0,0.0,-1.0,-1.0,,,
+24,b2: ECB will adopt a climate mandate,l2: Rest of the world will have less ambition in climate policies than the EU,b2,l2,,,,,0.0,0.0,-1.0,-2.0,,,,,,,,,,,-1.0,0.0,0.0
+25,b2: ECB will adopt a climate mandate,m2: EU income inequality will be lower than today,b2,m2,,,,,,,,,0.0,0.0,1.0,2.0,0.0,,,,,,,,
+26,b2: ECB will adopt a climate mandate,n2: Green technology prices will fall substantially compared to today's prices,b2,n2,,,,,1.0,0.0,-1.0,2.0,,,,,,2.0,2.0,0.0,1.0,1.0,,,
+27,b2: ECB will adopt a climate mandate,o2: EU climate policies will be stable and predictable over time,b2,o2,,,,,1.0,1.0,1.0,2.0,,,,,,,,,,,,,
+28,c2: EU FMA's will fully take climate transition risks into account,a2: EU green financial policies will be ambitious,c2,a2,2.0,3.0,0.0,0.0,-3.0,-2.0,-1.0,2.0,,,,,,,,,,,,,
+29,c2: EU FMA's will fully take climate transition risks into account,b2: ECB will adopt a climate mandate,c2,b2,2.0,-2.0,0.0,1.0,-1.0,0.0,-1.0,-2.0,,,,,,,,,,,,,
+30,c2: EU FMA's will fully take climate transition risks into account,d2: Carbon-intensive firms will have higher cost of capital than green firms,c2,d2,3.0,3.0,3.0,3.0,,,,,,,,,,,,,,,,,
+31,c2: EU FMA's will fully take climate transition risks into account,e2: EU CO2 prices will be high (above 150€),c2,e2,0.0,3.0,2.0,0.0,,,,,,,,,,,,,,,-1.0,0.0,-2.0
+32,c2: EU FMA's will fully take climate transition risks into account,f2: Investments in climate adaptation will be high,c2,f2,1.0,0.0,2.0,1.0,,,,,,,,,,,,,,,1.0,1.0,3.0
+33,c2: EU FMA's will fully take climate transition risks into account,g2: Comprehensive climate risk data will be available,c2,g2,3.0,0.0,2.0,0.0,,,,,,,,,,,,,,,,,
+34,c2: EU FMA's will fully take climate transition risks into account,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,c2,h2,2.0,2.0,0.0,0.0,,,,,0.0,2.0,3.0,0.0,0.0,,,,,,,,
+35,c2: EU FMA's will fully take climate transition risks into account,i2: Movements against climate policies have strong political influence,c2,i2,0.0,-2.0,0.0,-1.0,,,,,0.0,0.0,1.0,0.0,0.0,,,,,,,,
+36,c2: EU FMA's will fully take climate transition risks into account,j2: EU GDP will increase,c2,j2,0.0,1.0,0.0,0.0,,,,,,,,,,1.0,2.0,-2.0,2.0,-1.0,,,
+37,c2: EU FMA's will fully take climate transition risks into account,k2: Global mean temperature is on a path towards >3 degree,c2,k2,3.0,-3.0,-3.0,-2.0,,,,,,,,,,-2.0,-2.0,-2.0,-2.0,-1.0,,,
+38,c2: EU FMA's will fully take climate transition risks into account,l2: Rest of the world will have less ambition in climate policies than the EU,c2,l2,1.0,-1.0,0.0,0.0,,,,,,,,,,,,,,,-1.0,0.0,2.0
+39,c2: EU FMA's will fully take climate transition risks into account,m2: EU income inequality will be lower than today,c2,m2,0.0,0.0,0.0,0.0,,,,,0.0,1.0,-1.0,0.0,0.0,,,,,,,,
+40,c2: EU FMA's will fully take climate transition risks into account,n2: Green technology prices will fall substantially compared to today's prices,c2,n2,0.0,0.0,2.0,2.0,,,,,,,,,,2.0,0.0,2.0,3.0,1.0,,,
+41,c2: EU FMA's will fully take climate transition risks into account,o2: EU climate policies will be stable and predictable over time,c2,o2,2.0,3.0,2.0,0.0,0.0,0.0,1.0,1.0,,,,,,,,,,,,,
+42,d2: Carbon-intensive firms will have higher cost of capital than green firms,a2: EU green financial policies will be ambitious,d2,a2,-2.0,1.0,-1.0,0.0,-3.0,-1.0,0.0,0.0,,,,,,,,,,,,,
+43,d2: Carbon-intensive firms will have higher cost of capital than green firms,b2: ECB will adopt a climate mandate,d2,b2,,,,,-1.0,0.0,1.0,-1.0,,,,,,,,,,,,,
+44,d2: Carbon-intensive firms will have higher cost of capital than green firms,c2: EU FMA's will fully take climate transition risks into account,d2,c2,1.0,1.0,2.0,1.0,,,,,,,,,,,,,,,,,
+45,d2: Carbon-intensive firms will have higher cost of capital than green firms,e2: EU CO2 prices will be high (above 150€),d2,e2,-3.0,1.0,0.0,0.0,,,,,,,,,,,,,,,2.0,0.0,2.0
+46,d2: Carbon-intensive firms will have higher cost of capital than green firms,f2: Investments in climate adaptation will be high,d2,f2,0.0,0.0,-1.0,0.0,,,,,,,,,,,,,,,2.0,0.0,0.0
+47,d2: Carbon-intensive firms will have higher cost of capital than green firms,g2: Comprehensive climate risk data will be available,d2,g2,2.0,3.0,0.0,0.0,,,,,,,,,,,,,,,,,
+48,d2: Carbon-intensive firms will have higher cost of capital than green firms,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,d2,h2,3.0,3.0,2.0,3.0,,,,,2.0,2.0,2.0,3.0,2.0,,,,,,,,
+49,d2: Carbon-intensive firms will have higher cost of capital than green firms,i2: Movements against climate policies have strong political influence,d2,i2,,,,,,,,,,,,,,,,,,,,,
+50,d2: Carbon-intensive firms will have higher cost of capital than green firms,j2: EU GDP will increase,d2,j2,1.0,1.0,2.0,0.0,,,,,,,,,,1.0,0.0,-1.0,0.0,-1.0,,,
+51,d2: Carbon-intensive firms will have higher cost of capital than green firms,k2: Global mean temperature is on a path towards >3 degree,d2,k2,2.0,-1.0,-3.0,2.0,,,,,,,,,,-2.0,-3.0,-2.0,-1.0,-1.0,,,
+52,d2: Carbon-intensive firms will have higher cost of capital than green firms,l2: Rest of the world will have less ambition in climate policies than the EU,d2,l2,0.0,-1.0,0.0,0.0,,,,,,,,,,,,,,,-1.0,0.0,2.0
+53,d2: Carbon-intensive firms will have higher cost of capital than green firms,m2: EU income inequality will be lower than today,d2,m2,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,
+54,d2: Carbon-intensive firms will have higher cost of capital than green firms,n2: Green technology prices will fall substantially compared to today's prices,d2,n2,1.0,-2.0,3.0,2.0,,,,,,,,,,2.0,3.0,1.0,0.0,1.0,,,
+55,d2: Carbon-intensive firms will have higher cost of capital than green firms,o2: EU climate policies will be stable and predictable over time,d2,o2,0.0,2.0,2.0,0.0,0.0,0.0,1.0,1.0,,,,,,,,,,,,,
+56,e2: EU CO2 prices will be high (above 150€),a2: EU green financial policies will be ambitious,e2,a2,,,,,0.0,0.0,-1.0,3.0,,,,,,,,,,,-2.0,0.0,0.0
+57,e2: EU CO2 prices will be high (above 150€),b2: ECB will adopt a climate mandate,e2,b2,,,,,0.0,0.0,0.0,3.0,,,,,,,,,,,1.0,0.0,0.0
+58,e2: EU CO2 prices will be high (above 150€),c2: EU FMA's will fully take climate transition risks into account,e2,c2,2.0,3.0,3.0,3.0,,,,,,,,,,,,,,,2.0,2.0,1.0
+59,e2: EU CO2 prices will be high (above 150€),d2: Carbon-intensive firms will have higher cost of capital than green firms,e2,d2,0.0,3.0,3.0,3.0,,,,,,,,,,,,,,,2.0,3.0,2.0
+60,e2: EU CO2 prices will be high (above 150€),f2: Investments in climate adaptation will be high,e2,f2,,,,,,,,,,,,,,,,,,,2.0,0.0,0.0
+61,e2: EU CO2 prices will be high (above 150€),g2: Comprehensive climate risk data will be available,e2,g2,0.0,1.0,2.0,1.0,,,,,,,,,,,,,,,2.0,0.0,0.0
+62,e2: EU CO2 prices will be high (above 150€),h2: carbon-intensive sectors will lobby strongly against the low carbon transition,e2,h2,,,,,,,,,3.0,3.0,2.0,1.0,1.0,,,,,,-1.0,-1.0,3.0
+63,e2: EU CO2 prices will be high (above 150€),i2: Movements against climate policies have strong political influence,e2,i2,,,,,,,,,2.0,3.0,3.0,0.0,0.0,,,,,,-1.0,2.0,0.0
+64,e2: EU CO2 prices will be high (above 150€),j2: EU GDP will increase,e2,j2,,,,,,,,,,,,,,0.0,-1.0,-1.0,0.0,-2.0,-1.0,0.0,-2.0
+65,e2: EU CO2 prices will be high (above 150€),k2: Global mean temperature is on a path towards >3 degree,e2,k2,,,,,,,,,,,,,,-2.0,-3.0,-2.0,-2.0,-2.0,-1.0,-3.0,1.0
+66,e2: EU CO2 prices will be high (above 150€),l2: Rest of the world will have less ambition in climate policies than the EU,e2,l2,,,,,,,,,,,,,,,,,,,-1.0,0.0,2.0
+67,e2: EU CO2 prices will be high (above 150€),m2: EU income inequality will be lower than today,e2,m2,,,,,,,,,0.0,-2.0,-2.0,-1.0,0.0,,,,,,1.0,0.0,0.0
+68,e2: EU CO2 prices will be high (above 150€),n2: Green technology prices will fall substantially compared to today's prices,e2,n2,,,,,,,,,,,,,,3.0,2.0,3.0,3.0,2.0,-2.0,3.0,3.0
+69,e2: EU CO2 prices will be high (above 150€),o2: EU climate policies will be stable and predictable over time,e2,o2,,,,,-1.0,0.0,0.0,3.0,,,,,,,,,,,2.0,2.0,3.0
+70,f2: Investments in climate adaptation will be high,a2: EU green financial policies will be ambitious,f2,a2,,,,,0.0,0.0,-1.0,3.0,,,,,,,,,,,2.0,0.0,1.0
+71,f2: Investments in climate adaptation will be high,b2: ECB will adopt a climate mandate,f2,b2,,,,,0.0,1.0,1.0,0.0,,,,,,,,,,,2.0,0.0,0.0
+72,f2: Investments in climate adaptation will be high,c2: EU FMA's will fully take climate transition risks into account,f2,c2,-1.0,0.0,0.0,0.0,,,,,,,,,,,,,,,1.0,0.0,3.0
+73,f2: Investments in climate adaptation will be high,d2: Carbon-intensive firms will have higher cost of capital than green firms,f2,d2,0.0,1.0,-1.0,0.0,,,,,,,,,,,,,,,2.0,0.0,0.0
+74,f2: Investments in climate adaptation will be high,e2: EU CO2 prices will be high (above 150€),f2,e2,,,,,,,,,,,,,,,,,,,2.0,0.0,0.0
+75,f2: Investments in climate adaptation will be high,g2: Comprehensive climate risk data will be available,f2,g2,1.0,0.0,0.0,0.0,,,,,,,,,,,,,,,2.0,0.0,3.0
+76,f2: Investments in climate adaptation will be high,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,f2,h2,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,,,2.0,0.0,0.0
+77,f2: Investments in climate adaptation will be high,i2: Movements against climate policies have strong political influence,f2,i2,,,,,,,,,-1.0,0.0,0.0,0.0,0.0,,,,,,-1.0,0.0,0.0
+78,f2: Investments in climate adaptation will be high,j2: EU GDP will increase,f2,j2,,,,,,,,,,,,,,2.0,2.0,3.0,2.0,1.0,1.0,1.0,2.0
+79,f2: Investments in climate adaptation will be high,k2: Global mean temperature is on a path towards >3 degree,f2,k2,,,,,,,,,,,,,,2.0,0.0,-2.0,0.0,-1.0,-1.0,2.0,0.0
+80,f2: Investments in climate adaptation will be high,l2: Rest of the world will have less ambition in climate policies than the EU,f2,l2,,,,,,,,,,,,,,,,,,,-2.0,1.0,0.0
+81,f2: Investments in climate adaptation will be high,m2: EU income inequality will be lower than today,f2,m2,,,,,,,,,,,,,,,,,,,,,
+82,f2: Investments in climate adaptation will be high,n2: Green technology prices will fall substantially compared to today's prices,f2,n2,,,,,,,,,,,,,,-1.0,0.0,-1.0,0.0,2.0,2.0,0.0,0.0
+83,f2: Investments in climate adaptation will be high,o2: EU climate policies will be stable and predictable over time,f2,o2,,,,,0.0,1.0,1.0,0.0,,,,,,,,,,,2.0,0.0,0.0
+84,g2: Comprehensive climate risk data will be available,a2: EU green financial policies will be ambitious,g2,a2,1.0,2.0,2.0,2.0,0.0,2.0,2.0,1.0,,,,,,,,,,,,,
+85,g2: Comprehensive climate risk data will be available,b2: ECB will adopt a climate mandate,g2,b2,0.0,1.0,2.0,1.0,0.0,1.0,2.0,2.0,,,,,,,,,,,,,
+86,g2: Comprehensive climate risk data will be available,c2: EU FMA's will fully take climate transition risks into account,g2,c2,1.0,2.0,3.0,1.0,,,,,,,,,,,,,,,,,
+87,g2: Comprehensive climate risk data will be available,d2: Carbon-intensive firms will have higher cost of capital than green firms,g2,d2,1.0,1.0,3.0,1.0,,,,,,,,,,,,,,,,,
+88,g2: Comprehensive climate risk data will be available,e2: EU CO2 prices will be high (above 150€),g2,e2,0.0,1.0,2.0,2.0,,,,,,,,,,,,,,,1.0,0.0,1.0
+89,g2: Comprehensive climate risk data will be available,f2: Investments in climate adaptation will be high,g2,f2,2.0,1.0,2.0,1.0,,,,,,,,,,,,,,,1.0,0.0,3.0
+90,g2: Comprehensive climate risk data will be available,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,g2,h2,0.0,1.0,-2.0,3.0,,,,,0.0,0.0,2.0,0.0,0.0,,,,,,,,
+91,g2: Comprehensive climate risk data will be available,i2: Movements against climate policies have strong political influence,g2,i2,-1.0,2.0,-1.0,-1.0,,,,,0.0,0.0,-1.0,0.0,0.0,,,,,,,,
+92,g2: Comprehensive climate risk data will be available,j2: EU GDP will increase,g2,j2,,,,,,,,,,,,,,,,,,,,,
+93,g2: Comprehensive climate risk data will be available,k2: Global mean temperature is on a path towards >3 degree,g2,k2,1.0,-1.0,-3.0,0.0,,,,,,,,,,-2.0,-1.0,-1.0,-1.0,0.0,,,
+94,g2: Comprehensive climate risk data will be available,l2: Rest of the world will have less ambition in climate policies than the EU,g2,l2,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,1.0,0.0,0.0
+95,g2: Comprehensive climate risk data will be available,m2: EU income inequality will be lower than today,g2,m2,,,,,,,,,,,,,,,,,,,,,
+96,g2: Comprehensive climate risk data will be available,n2: Green technology prices will fall substantially compared to today's prices,g2,n2,0.0,0.0,2.0,0.0,,,,,,,,,,2.0,0.0,1.0,2.0,0.0,,,
+97,g2: Comprehensive climate risk data will be available,o2: EU climate policies will be stable and predictable over time,g2,o2,1.0,1.0,2.0,0.0,1.0,1.0,2.0,1.0,,,,,,,,,,,,,
+98,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,a2: EU green financial policies will be ambitious,h2,a2,,,,,2.0,-1.0,-2.0,-3.0,-3.0,-3.0,-2.0,-3.0,-2.0,,,,,,,,
+99,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,b2: ECB will adopt a climate mandate,h2,b2,,,,,0.0,0.0,-2.0,2.0,0.0,-2.0,-2.0,-2.0,0.0,,,,,,,,
+100,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,c2: EU FMA's will fully take climate transition risks into account,h2,c2,-2.0,0.0,-1.0,-2.0,,,,,-1.0,0.0,-2.0,-2.0,-1.0,,,,,,,,
+101,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,d2: Carbon-intensive firms will have higher cost of capital than green firms,h2,d2,-2.0,-3.0,-2.0,-2.0,,,,,-1.0,0.0,-1.0,-2.0,0.0,,,,,,,,
+102,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,e2: EU CO2 prices will be high (above 150€),h2,e2,,,,,,,,,-3.0,-3.0,-3.0,-1.0,0.0,,,,,,-3.0,-3.0,-3.0
+103,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,f2: Investments in climate adaptation will be high,h2,f2,,,,,,,,,0.0,1.0,-1.0,-1.0,0.0,,,,,,-2.0,0.0,2.0
+104,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,g2: Comprehensive climate risk data will be available,h2,g2,-2.0,0.0,-1.0,-2.0,,,,,-1.0,-1.0,0.0,-2.0,-1.0,,,,,,,,
+105,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,i2: Movements against climate policies have strong political influence,h2,i2,,,,,,,,,3.0,2.0,3.0,3.0,1.0,,,,,,,,
+106,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,j2: EU GDP will increase,h2,j2,,,,,,,,,0.0,-2.0,-2.0,-2.0,0.0,-1.0,0.0,0.0,-2.0,0.0,,,
+107,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,k2: Global mean temperature is on a path towards >3 degree,h2,k2,,,,,,,,,2.0,3.0,3.0,3.0,3.0,2.0,2.0,1.0,1.0,1.0,,,
+108,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,l2: Rest of the world will have less ambition in climate policies than the EU,h2,l2,,,,,,,,,1.0,0.0,1.0,-1.0,0.0,,,,,,1.0,0.0,1.0
+109,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,m2: EU income inequality will be lower than today,h2,m2,,,,,,,,,0.0,0.0,-2.0,0.0,0.0,,,,,,,,
+110,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,n2: Green technology prices will fall substantially compared to today's prices,h2,n2,,,,,,,,,0.0,-1.0,0.0,-2.0,0.0,-2.0,-2.0,-2.0,-1.0,0.0,,,
+111,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,o2: EU climate policies will be stable and predictable over time,h2,o2,,,,,-2.0,-1.0,-2.0,-3.0,-2.0,1.0,-3.0,-1.0,-1.0,,,,,,,,
+112,i2: Movements against climate policies have strong political influence,a2: EU green financial policies will be ambitious,i2,a2,,,,,0.0,-2.0,-3.0,-2.0,-2.0,0.0,-1.0,0.0,0.0,,,,,,,,
+113,i2: Movements against climate policies have strong political influence,b2: ECB will adopt a climate mandate,i2,b2,,,,,0.0,-1.0,-1.0,-2.0,0.0,0.0,0.0,-1.0,0.0,,,,,,,,
+114,i2: Movements against climate policies have strong political influence,c2: EU FMA's will fully take climate transition risks into account,i2,c2,0.0,1.0,0.0,0.0,,,,,1.0,0.0,0.0,-2.0,0.0,,,,,,,,
+115,i2: Movements against climate policies have strong political influence,d2: Carbon-intensive firms will have higher cost of capital than green firms,i2,d2,0.0,-1.0,0.0,-1.0,,,,,-1.0,0.0,-2.0,0.0,0.0,,,,,,,,
+116,i2: Movements against climate policies have strong political influence,e2: EU CO2 prices will be high (above 150€),i2,e2,,,,,,,,,0.0,0.0,-3.0,-3.0,0.0,,,,,,-2.0,-3.0,-2.0
+117,i2: Movements against climate policies have strong political influence,f2: Investments in climate adaptation will be high,i2,f2,,,,,,,,,0.0,0.0,-1.0,-1.0,0.0,,,,,,-3.0,1.0,0.0
+118,i2: Movements against climate policies have strong political influence,g2: Comprehensive climate risk data will be available,i2,g2,0.0,0.0,0.0,0.0,,,,,-1.0,0.0,0.0,0.0,0.0,,,,,,,,
+119,i2: Movements against climate policies have strong political influence,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,i2,h2,,,,,,,,,1.0,0.0,3.0,2.0,2.0,,,,,,,,
+120,i2: Movements against climate policies have strong political influence,j2: EU GDP will increase,i2,j2,,,,,,,,,-3.0,0.0,-2.0,-3.0,0.0,-1.0,0.0,-1.0,0.0,0.0,,,
+121,i2: Movements against climate policies have strong political influence,k2: Global mean temperature is on a path towards >3 degree,i2,k2,,,,,,,,,3.0,0.0,3.0,2.0,2.0,2.0,3.0,1.0,1.0,1.0,,,
+122,i2: Movements against climate policies have strong political influence,l2: Rest of the world will have less ambition in climate policies than the EU,i2,l2,,,,,,,,,0.0,0.0,2.0,0.0,0.0,,,,,,-1.0,-2.0,1.0
+123,i2: Movements against climate policies have strong political influence,m2: EU income inequality will be lower than today,i2,m2,,,,,,,,,0.0,0.0,-2.0,0.0,0.0,,,,,,,,
+124,i2: Movements against climate policies have strong political influence,n2: Green technology prices will fall substantially compared to today's prices,i2,n2,,,,,,,,,,,,,,,,,,,,,
+125,i2: Movements against climate policies have strong political influence,o2: EU climate policies will be stable and predictable over time,i2,o2,,,,,1.0,-2.0,-2.0,-3.0,0.0,-2.0,-3.0,-2.0,-1.0,,,,,,,,
+126,j2: EU GDP will increase,a2: EU green financial policies will be ambitious,j2,a2,,,,,0.0,0.0,2.0,1.0,,,,,,2.0,2.0,0.0,1.0,0.0,,,
+127,j2: EU GDP will increase,b2: ECB will adopt a climate mandate,j2,b2,,,,,0.0,0.0,1.0,0.0,,,,,,1.0,0.0,3.0,0.0,0.0,,,
+128,j2: EU GDP will increase,c2: EU FMA's will fully take climate transition risks into account,j2,c2,,,,,,,,,,,,,,,,,,,,,
+129,j2: EU GDP will increase,d2: Carbon-intensive firms will have higher cost of capital than green firms,j2,d2,,,,,,,,,,,,,,,,,,,,,
+130,j2: EU GDP will increase,e2: EU CO2 prices will be high (above 150€),j2,e2,,,,,,,,,,,,,,1.0,1.0,3.0,2.0,2.0,2.0,1.0,3.0
+131,j2: EU GDP will increase,f2: Investments in climate adaptation will be high,j2,f2,,,,,,,,,,,,,,3.0,2.0,3.0,1.0,2.0,2.0,2.0,2.0
+132,j2: EU GDP will increase,g2: Comprehensive climate risk data will be available,j2,g2,,,,,,,,,,,,,,,,,,,,,
+133,j2: EU GDP will increase,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,j2,h2,,,,,,,,,0.0,0.0,0.0,-2.0,0.0,-1.0,-1.0,-3.0,-1.0,0.0,,,
+134,j2: EU GDP will increase,i2: Movements against climate policies have strong political influence,j2,i2,,,,,,,,,0.0,-2.0,-1.0,-1.0,0.0,-2.0,-2.0,-1.0,0.0,0.0,,,
+135,j2: EU GDP will increase,k2: Global mean temperature is on a path towards >3 degree,j2,k2,,,,,,,,,,,,,,0.0,2.0,-3.0,0.0,0.0,,,
+136,j2: EU GDP will increase,l2: Rest of the world will have less ambition in climate policies than the EU,j2,l2,,,,,,,,,,,,,,,,,,,,,
+137,j2: EU GDP will increase,m2: EU income inequality will be lower than today,j2,m2,,,,,,,,,1.0,0.0,1.0,0.0,0.0,-2.0,0.0,-2.0,2.0,1.0,,,
+138,j2: EU GDP will increase,n2: Green technology prices will fall substantially compared to today's prices,j2,n2,,,,,,,,,,,,,,2.0,0.0,2.0,1.0,1.0,,,
+139,j2: EU GDP will increase,o2: EU climate policies will be stable and predictable over time,j2,o2,,,,,0.0,1.0,2.0,0.0,,,,,,2.0,0.0,2.0,1.0,1.0,,,
+140,k2: Global mean temperature is on a path towards >3 degree,a2: EU green financial policies will be ambitious,k2,a2,,,,,3.0,2.0,2.0,2.0,,,,,,0.0,2.0,1.0,0.0,1.0,,,
+141,k2: Global mean temperature is on a path towards >3 degree,b2: ECB will adopt a climate mandate,k2,b2,,,,,1.0,2.0,2.0,3.0,,,,,,-1.0,2.0,0.0,0.0,1.0,,,
+142,k2: Global mean temperature is on a path towards >3 degree,c2: EU FMA's will fully take climate transition risks into account,k2,c2,0.0,0.0,-2.0,0.0,,,,,,,,,,-2.0,-1.0,0.0,0.0,2.0,,,
+143,k2: Global mean temperature is on a path towards >3 degree,d2: Carbon-intensive firms will have higher cost of capital than green firms,k2,d2,3.0,3.0,-1.0,0.0,,,,,,,,,,2.0,0.0,2.0,0.0,2.0,,,
+144,k2: Global mean temperature is on a path towards >3 degree,e2: EU CO2 prices will be high (above 150€),k2,e2,,,,,,,,,,,,,,2.0,2.0,3.0,0.0,1.0,1.0,-1.0,0.0
+145,k2: Global mean temperature is on a path towards >3 degree,f2: Investments in climate adaptation will be high,k2,f2,,,,,,,,,,,,,,3.0,3.0,3.0,3.0,2.0,3.0,3.0,3.0
+146,k2: Global mean temperature is on a path towards >3 degree,g2: Comprehensive climate risk data will be available,k2,g2,0.0,0.0,0.0,0.0,,,,,,,,,,3.0,0.0,2.0,0.0,1.0,,,
+147,k2: Global mean temperature is on a path towards >3 degree,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,k2,h2,,,,,,,,,0.0,-1.0,3.0,-2.0,-1.0,-2.0,0.0,-1.0,0.0,0.0,,,
+148,k2: Global mean temperature is on a path towards >3 degree,i2: Movements against climate policies have strong political influence,k2,i2,,,,,,,,,-2.0,-1.0,-1.0,0.0,0.0,-2.0,-3.0,-2.0,-1.0,-2.0,,,
+149,k2: Global mean temperature is on a path towards >3 degree,j2: EU GDP will increase,k2,j2,,,,,,,,,,,,,,-1.0,-3.0,-2.0,-2.0,-2.0,,,
+150,k2: Global mean temperature is on a path towards >3 degree,l2: Rest of the world will have less ambition in climate policies than the EU,k2,l2,,,,,,,,,,,,,,2.0,0.0,-2.0,0.0,-2.0,-1.0,2.0,-1.0
+151,k2: Global mean temperature is on a path towards >3 degree,m2: EU income inequality will be lower than today,k2,m2,,,,,,,,,-2.0,-3.0,-2.0,-2.0,2.0,3.0,-3.0,2.0,0.0,0.0,,,
+152,k2: Global mean temperature is on a path towards >3 degree,n2: Green technology prices will fall substantially compared to today's prices,k2,n2,,,,,,,,,,,,,,2.0,0.0,3.0,0.0,2.0,,,
+153,k2: Global mean temperature is on a path towards >3 degree,o2: EU climate policies will be stable and predictable over time,k2,o2,,,,,-3.0,1.0,3.0,-3.0,,,,,,-2.0,-1.0,1.0,-1.0,0.0,,,
+154,l2: Rest of the world will have less ambition in climate policies than the EU,a2: EU green financial policies will be ambitious,l2,a2,,,,,0.0,-1.0,-2.0,-2.0,,,,,,,,,,,1.0,0.0,0.0
+155,l2: Rest of the world will have less ambition in climate policies than the EU,b2: ECB will adopt a climate mandate,l2,b2,,,,,0.0,-1.0,-1.0,-1.0,,,,,,,,,,,-1.0,0.0,0.0
+156,l2: Rest of the world will have less ambition in climate policies than the EU,c2: EU FMA's will fully take climate transition risks into account,l2,c2,-2.0,0.0,0.0,-1.0,,,,,,,,,,,,,,,-1.0,0.0,0.0
+157,l2: Rest of the world will have less ambition in climate policies than the EU,d2: Carbon-intensive firms will have higher cost of capital than green firms,l2,d2,-1.0,-2.0,-2.0,0.0,,,,,,,,,,,,,,,-1.0,1.0,-3.0
+158,l2: Rest of the world will have less ambition in climate policies than the EU,e2: EU CO2 prices will be high (above 150€),l2,e2,,,,,,,,,,,,,,,,,,,-2.0,1.0,0.0
+159,l2: Rest of the world will have less ambition in climate policies than the EU,f2: Investments in climate adaptation will be high,l2,f2,,,,,,,,,,,,,,,,,,,-1.0,1.0,3.0
+160,l2: Rest of the world will have less ambition in climate policies than the EU,g2: Comprehensive climate risk data will be available,l2,g2,0.0,-2.0,-2.0,-1.0,,,,,,,,,,,,,,,-2.0,0.0,0.0
+161,l2: Rest of the world will have less ambition in climate policies than the EU,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,l2,h2,,,,,,,,,3.0,2.0,0.0,2.0,1.0,,,,,,2.0,0.0,3.0
+162,l2: Rest of the world will have less ambition in climate policies than the EU,i2: Movements against climate policies have strong political influence,l2,i2,,,,,,,,,2.0,-1.0,0.0,-2.0,0.0,,,,,,1.0,0.0,2.0
+163,l2: Rest of the world will have less ambition in climate policies than the EU,j2: EU GDP will increase,l2,j2,,,,,,,,,,,,,,1.0,-1.0,-3.0,0.0,-1.0,,,
+164,l2: Rest of the world will have less ambition in climate policies than the EU,k2: Global mean temperature is on a path towards >3 degree,l2,k2,,,,,,,,,,,,,,2.0,3.0,3.0,2.0,3.0,3.0,3.0,3.0
+165,l2: Rest of the world will have less ambition in climate policies than the EU,m2: EU income inequality will be lower than today,l2,m2,,,,,,,,,,,,,,,,,,,,,
+166,l2: Rest of the world will have less ambition in climate policies than the EU,n2: Green technology prices will fall substantially compared to today's prices,l2,n2,,,,,,,,,,,,,,-2.0,0.0,-3.0,-1.0,-1.0,1.0,-2.0,-3.0
+167,l2: Rest of the world will have less ambition in climate policies than the EU,o2: EU climate policies will be stable and predictable over time,l2,o2,,,,,0.0,-2.0,-2.0,-2.0,,,,,,,,,,,-1.0,0.0,-2.0
+168,m2: EU income inequality will be lower than today,a2: EU green financial policies will be ambitious,m2,a2,,,,,,,,,,,,,,,,,,,,,
+169,m2: EU income inequality will be lower than today,b2: ECB will adopt a climate mandate,m2,b2,,,,,,,,,,,,,,,,,,,,,
+170,m2: EU income inequality will be lower than today,c2: EU FMA's will fully take climate transition risks into account,m2,c2,,,,,,,,,,,,,,,,,,,,,
+171,m2: EU income inequality will be lower than today,d2: Carbon-intensive firms will have higher cost of capital than green firms,m2,d2,,,,,,,,,,,,,,,,,,,,,
+172,m2: EU income inequality will be lower than today,e2: EU CO2 prices will be high (above 150€),m2,e2,,,,,,,,,0.0,0.0,2.0,-1.0,0.0,,,,,,1.0,2.0,1.0
+173,m2: EU income inequality will be lower than today,f2: Investments in climate adaptation will be high,m2,f2,,,,,,,,,,,,,,,,,,,,,
+174,m2: EU income inequality will be lower than today,g2: Comprehensive climate risk data will be available,m2,g2,,,,,,,,,,,,,,,,,,,,,
+175,m2: EU income inequality will be lower than today,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,m2,h2,,,,,,,,,,,,,,,,,,,,,
+176,m2: EU income inequality will be lower than today,i2: Movements against climate policies have strong political influence,m2,i2,,,,,,,,,0.0,0.0,-2.0,0.0,3.0,,,,,,,,
+177,m2: EU income inequality will be lower than today,j2: EU GDP will increase,m2,j2,,,,,,,,,0.0,0.0,0.0,0.0,0.0,1.0,2.0,1.0,0.0,1.0,,,
+178,m2: EU income inequality will be lower than today,k2: Global mean temperature is on a path towards >3 degree,m2,k2,,,,,,,,,,,,,,,,,,,,,
+179,m2: EU income inequality will be lower than today,l2: Rest of the world will have less ambition in climate policies than the EU,m2,l2,,,,,,,,,,,,,,,,,,,,,
+180,m2: EU income inequality will be lower than today,n2: Green technology prices will fall substantially compared to today's prices,m2,n2,,,,,,,,,,,,,,,,,,,,,
+181,m2: EU income inequality will be lower than today,o2: EU climate policies will be stable and predictable over time,m2,o2,,,,,0.0,1.0,0.0,2.0,0.0,1.0,1.0,1.0,-1.0,,,,,,,,
+182,n2: Green technology prices will fall substantially compared to today's prices,a2: EU green financial policies will be ambitious,n2,a2,,,,,-3.0,2.0,2.0,2.0,,,,,,2.0,0.0,3.0,0.0,0.0,,,
+183,n2: Green technology prices will fall substantially compared to today's prices,b2: ECB will adopt a climate mandate,n2,b2,,,,,-1.0,0.0,-1.0,2.0,,,,,,,,,,,,,
+184,n2: Green technology prices will fall substantially compared to today's prices,c2: EU FMA's will fully take climate transition risks into account,n2,c2,0.0,0.0,0.0,0.0,,,,,,,,,,3.0,2.0,0.0,0.0,0.0,,,
+185,n2: Green technology prices will fall substantially compared to today's prices,d2: Carbon-intensive firms will have higher cost of capital than green firms,n2,d2,0.0,1.0,3.0,3.0,,,,,,,,,,2.0,1.0,0.0,2.0,1.0,,,
+186,n2: Green technology prices will fall substantially compared to today's prices,e2: EU CO2 prices will be high (above 150€),n2,e2,,,,,,,,,,,,,,-2.0,0.0,-3.0,-2.0,-1.0,-2.0,0.0,3.0
+187,n2: Green technology prices will fall substantially compared to today's prices,f2: Investments in climate adaptation will be high,n2,f2,,,,,,,,,,,,,,-1.0,0.0,1.0,0.0,3.0,2.0,0.0,-1.0
+188,n2: Green technology prices will fall substantially compared to today's prices,g2: Comprehensive climate risk data will be available,n2,g2,,,,,,,,,,,,,,,,,,,,,
+189,n2: Green technology prices will fall substantially compared to today's prices,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,n2,h2,,,,,,,,,3.0,2.0,3.0,-3.0,-3.0,-2.0,2.0,-2.0,-2.0,-1.0,,,
+190,n2: Green technology prices will fall substantially compared to today's prices,i2: Movements against climate policies have strong political influence,n2,i2,,,,,,,,,-2.0,-2.0,-2.0,-2.0,-1.0,,,,,,,,
+191,n2: Green technology prices will fall substantially compared to today's prices,j2: EU GDP will increase,n2,j2,,,,,,,,,,,,,,2.0,2.0,3.0,2.0,1.0,,,
+192,n2: Green technology prices will fall substantially compared to today's prices,k2: Global mean temperature is on a path towards >3 degree,n2,k2,,,,,,,,,,,,,,3.0,3.0,-3.0,-3.0,-2.0,,,
+193,n2: Green technology prices will fall substantially compared to today's prices,l2: Rest of the world will have less ambition in climate policies than the EU,n2,l2,,,,,,,,,,,,,,-3.0,0.0,-3.0,-2.0,-2.0,-3.0,0.0,-3.0
+194,n2: Green technology prices will fall substantially compared to today's prices,m2: EU income inequality will be lower than today,n2,m2,,,,,,,,,0.0,0.0,0.0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,,,
+195,n2: Green technology prices will fall substantially compared to today's prices,o2: EU climate policies will be stable and predictable over time,n2,o2,,,,,0.0,0.0,2.0,3.0,,,,,,3.0,0.0,2.0,1.0,1.0,,,
+196,o2: EU climate policies will be stable and predictable over time,a2: EU green financial policies will be ambitious,o2,a2,,,,,-2.0,0.0,1.0,-1.0,,,,,,,,,,,,,
+197,o2: EU climate policies will be stable and predictable over time,b2: ECB will adopt a climate mandate,o2,b2,,,,,1.0,2.0,2.0,1.0,,,,,,,,,,,,,
+198,o2: EU climate policies will be stable and predictable over time,c2: EU FMA's will fully take climate transition risks into account,o2,c2,1.0,3.0,2.0,0.0,3.0,1.0,2.0,2.0,,,,,,,,,,,,,
+199,o2: EU climate policies will be stable and predictable over time,d2: Carbon-intensive firms will have higher cost of capital than green firms,o2,d2,1.0,3.0,1.0,0.0,3.0,0.0,2.0,3.0,,,,,,,,,,,,,
+200,o2: EU climate policies will be stable and predictable over time,e2: EU CO2 prices will be high (above 150€),o2,e2,,,,,3.0,0.0,0.0,2.0,,,,,,,,,,,1.0,3.0,3.0
+201,o2: EU climate policies will be stable and predictable over time,f2: Investments in climate adaptation will be high,o2,f2,,,,,0.0,1.0,2.0,3.0,,,,,,,,,,,2.0,0.0,-2.0
+202,o2: EU climate policies will be stable and predictable over time,g2: Comprehensive climate risk data will be available,o2,g2,1.0,1.0,1.0,0.0,3.0,0.0,2.0,2.0,,,,,,,,,,,,,
+203,o2: EU climate policies will be stable and predictable over time,h2: carbon-intensive sectors will lobby strongly against the low carbon transition,o2,h2,,,,,2.0,-2.0,2.0,0.0,0.0,0.0,2.0,-2.0,-1.0,,,,,,,,
+204,o2: EU climate policies will be stable and predictable over time,i2: Movements against climate policies have strong political influence,o2,i2,,,,,2.0,-1.0,1.0,-2.0,0.0,0.0,1.0,-1.0,0.0,,,,,,,,
+205,o2: EU climate policies will be stable and predictable over time,j2: EU GDP will increase,o2,j2,,,,,0.0,2.0,2.0,2.0,,,,,,1.0,2.0,2.0,3.0,1.0,,,
+206,o2: EU climate policies will be stable and predictable over time,k2: Global mean temperature is on a path towards >3 degree,o2,k2,,,,,-3.0,-2.0,-2.0,1.0,,,,,,-2.0,-2.0,-2.0,-2.0,-2.0,,,
+207,o2: EU climate policies will be stable and predictable over time,l2: Rest of the world will have less ambition in climate policies than the EU,o2,l2,,,,,-1.0,-2.0,1.0,2.0,,,,,,,,,,,-1.0,3.0,2.0
+208,o2: EU climate policies will be stable and predictable over time,m2: EU income inequality will be lower than today,o2,m2,,,,,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,,,,,,,
+209,o2: EU climate policies will be stable and predictable over time,n2: Green technology prices will fall substantially compared to today's prices,o2,n2,,,,,3.0,1.0,1.0,2.0,,,,,,2.0,2.0,3.0,2.0,0.0,,,
