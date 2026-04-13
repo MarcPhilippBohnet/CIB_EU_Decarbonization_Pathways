@@ -217,7 +217,8 @@ The consistent scenarios (Fig. 2 and all intervention figures) were identified u
 
 If you use this code or data, please cite the paper:
 
-> [Full citation to be added upon publication]
+Bohnet, Marc-Philipp, Philip Fliegel, Anne Schoenauer, Cosima van Mierlo, Maria Zioga, and Achim Hagen. 2026. "Integrating Political Economy and Financial Markets in Qualitative Scenario Analysis to Elicit EU Decarbonization Pathways." Earth System Governance 28: 100329.
+https://doi.org/10.1016/j.esg.2026.100329.
 
 ---
 
